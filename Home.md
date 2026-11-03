@@ -1,1 +1,37 @@
 # MatchPoint — Wiki del proyecto
+
+**Cliente:** Nexo Digital Labs
+**Equipo:** Equipo 3
+
+Para las comunidades deportivas y los organizadores de competencias que hoy administran torneos, pronósticos y créditos con hojas de cálculo y registros manuales, MatchPoint es una plataforma web que centraliza la gestión de torneos, el registro de pronósticos y el control de créditos virtuales no monetarios. A diferencia de las herramientas independientes, nuestro producto registra cada movimiento en un libro mayor que no se puede borrar, evita descuentos duplicados ante reintentos u operaciones simultáneas y liquida los resultados de forma verificable, para que cada saldo pueda comprobarse a partir de su historial.
+
+## Contenido de la wiki
+
+| Página | Descripción |
+|---|---|
+| [Mapa de historias de usuario](Mapa-de-historias-de-usuario) | Recorrido de cada persona en MatchPoint y las 15 historias de usuario organizadas en dos entregas. |
+| [Backlog](Backlog) | Lista priorizada de las historias HU01 a HU15, con prioridad y criterios de aceptación. |
+| [Sprint 1 Backlog](Sprint-1-Backlog) | Historias del Sprint 1 con responsable, estimación, detalle, mockups y revisión. |
+| [Canvas de Equipo](Canvas-de-Equipo) | Propósito, metas, roles, valores y reglas de trabajo del equipo. |
+
+## Equipo
+
+| Integrante | Rol |
+|---|---|
+| Daniel Zuluaga | Product Owner |
+| Karla Martín | Scrum Master |
+| Dana Quevedo | Desarrolladora |
+| Sebastián Barreto | Desarrollador |
+
+## Objetivos del proyecto
+
+- Entregar el MVP de MatchPoint al cierre del semestre.
+- Lograr 0 saldos duplicados o negativos en las pruebas de concurrencia de la entrega final.
+- Cumplir el 100 % de las entregas de la guía en la fecha acordada.
+
+## Organización por entregas
+
+| Entrega | Enfoque | Historias |
+|---|---|---|
+| Primera entrega | Entrar, organizar torneos, participar, publicar resultados y consultar | HU01 a HU11 (prioridad alta) |
+| Después | Cancelaciones, correcciones y reportes | HU12 a HU15 (prioridad media) |
