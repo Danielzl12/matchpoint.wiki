@@ -2,7 +2,7 @@
 
 **Cliente:** Nexo Digital Labs **Equipo:** Equipo 3
 
-**Enlace al tablero del Sprint 1:** _(pegar aquí el enlace del tablero de Trello)_
+**Enlace al tablero del Sprint 1:** https://trello.com/b/LtNyZnp8/matchpoint
 
 Para el Sprint 1 se priorizaron las historias de la primera entrega que habilitan el resto del flujo: entrar a la plataforma (HU03, HU04), organizar torneos y eventos (HU01, HU02), ver lo disponible (HU05) y dar créditos iniciales (HU07). Las demás historias del [Backlog](Backlog) del producto quedan para sprints posteriores.
 
@@ -24,11 +24,11 @@ Para el Sprint 1 se priorizaron las historias de la primera entrega que habilita
 | ID | Nombre | Historia de usuario | Responsable | Estimación (puntos) |
 |---|---|---|---|---|
 | HU01 | Crear torneo | Como administrador, quiero crear un torneo y registrar sus equipos o jugadores, para organizar la competencia. | Daniel Zuluaga | 5 |
-| HU02 | Programar evento | Como administrador, quiero programar un evento con su hora de cierre y su tipo de pronóstico, para que los usuarios sepan cómo y hasta cuándo participar. | Karla Martín | 5 |
-| HU03 | Registrarme | Como usuario, quiero registrarme en la plataforma, para poder participar. | Dana Quevedo | 3 |
-| HU04 | Iniciar sesión | Como usuario, quiero iniciar sesión, para ver mi propia información. | Sebastián Barreto | 3 |
-| HU05 | Ver torneos y eventos | Como usuario, quiero ver los torneos y eventos disponibles, para decidir en cuál participar. | Dana Quevedo | 2 |
-| HU07 | Dar créditos iniciales | Como administrador, quiero dar créditos iniciales a los usuarios, para que puedan participar. | Sebastián Barreto | 3 |
+| HU02 | Programar evento | Como administrador, quiero programar un evento con su hora de cierre y su tipo de pronóstico, para que los usuarios sepan cómo y hasta cuándo participar. | Daniel Zuluaga | 5 |
+| HU03 | Registrarme | Como usuario, quiero registrarme en la plataforma, para poder participar. | Daniel Zuluaga | 3 |
+| HU04 | Iniciar sesión | Como usuario, quiero iniciar sesión, para ver mi propia información. | Daniel Zuluaga | 3 |
+| HU05 | Ver torneos y eventos | Como usuario, quiero ver los torneos y eventos disponibles, para decidir en cuál participar. | Karla Martín | 2 |
+| HU07 | Dar créditos iniciales | Como administrador, quiero dar créditos iniciales a los usuarios, para que puedan participar. | Karla Martín | 3 |
 | | | | **Total del sprint** | **21** |
 
 ## 4. Tablero del sprint backlog
@@ -37,7 +37,7 @@ _Estado inicial del SP1: todas las historias comienzan en Por hacer._
 
 | Por hacer | En progreso | En revisión | Hecho |
 |---|---|---|---|
-| HU01 Crear torneo · 5 pts · Daniel<br>HU02 Programar evento · 5 pts · Karla<br>HU03 Registrarme · 3 pts · Dana<br>HU04 Iniciar sesión · 3 pts · Sebastián<br>HU05 Ver torneos y eventos · 2 pts · Dana<br>HU07 Dar créditos iniciales · 3 pts · Sebastián | | | |
+| HU01 Crear torneo · 5 pts · Daniel<br>HU02 Programar evento · 5 pts · Daniel<br>HU03 Registrarme · 3 pts · Daniel<br>HU04 Iniciar sesión · 3 pts · Daniel<br>HU05 Ver torneos y eventos · 2 pts · Karla<br>HU07 Dar créditos iniciales · 3 pts · Karla | | | |
 
 ## 5. Detalle de cada historia de usuario
 
@@ -79,7 +79,7 @@ _Estado inicial del SP1: todas las historias comienzan en Por hacer._
 |---|---|
 | Nombre | Programar evento |
 | Descripción | Como administrador, quiero programar un evento con su hora de cierre y su tipo de pronóstico, para que los usuarios sepan cómo y hasta cuándo participar. La HU hace parte de la primera entrega (prioridad alta). |
-| Responsable | Karla Martín |
+| Responsable | Daniel Zuluaga |
 | Estimación | 5 puntos de historia |
 | Paso a paso | 1. El administrador abre el torneo y elige Programar evento. |
 | | 2. Selecciona los equipos o jugadores del evento y la fecha de inicio. |
@@ -97,13 +97,13 @@ _Estado inicial del SP1: todas las historias comienzan en Por hacer._
 
 | Criterio | Comentario | Realizado por |
 |---|---|---|
-| Completo | El detalle y el mockup son completos. Hace falta indicar el formato de fecha y hora, y qué mensaje recibe el administrador cuando la hora de cierre no es anterior al inicio. | Daniel Zuluaga |
-| Consistente | Es consistente con el backlog (cierre antes del inicio; tipos de pronóstico local/empate/visitante o ganador). El enunciado no aclara si el tipo de pronóstico se define por evento o por torneo; aquí se asumió por evento. | Daniel Zuluaga |
-| Negociable | Es necesaria: los usuarios solo pueden pronosticar sobre eventos programados. | Daniel Zuluaga |
-| Valiosa | Es valiosa porque define cómo y hasta cuándo se puede participar. | Daniel Zuluaga |
-| Estimable | Se puede estimar con la descripción y los criterios (5 puntos). | Daniel Zuluaga |
-| Pequeña | Tiene validaciones de fechas y dos tipos de pronóstico; es de tamaño medio y posiblemente tome más de 2 días. | Daniel Zuluaga |
-| Comprobable | Es comprobable: basta crear eventos con cierre válido e inválido y revisar el tipo de pronóstico elegido. Faltaría definir qué ocurre si el cierre es exactamente igual al inicio. | Daniel Zuluaga |
+| Completo | El detalle y el mockup son completos. Hace falta indicar el formato de fecha y hora, y qué mensaje recibe el administrador cuando la hora de cierre no es anterior al inicio. | Karla Martín |
+| Consistente | Es consistente con el backlog (cierre antes del inicio; tipos de pronóstico local/empate/visitante o ganador). El enunciado no aclara si el tipo de pronóstico se define por evento o por torneo; aquí se asumió por evento. | Karla Martín |
+| Negociable | Es necesaria: los usuarios solo pueden pronosticar sobre eventos programados. | Karla Martín |
+| Valiosa | Es valiosa porque define cómo y hasta cuándo se puede participar. | Karla Martín |
+| Estimable | Se puede estimar con la descripción y los criterios (5 puntos). | Karla Martín |
+| Pequeña | Tiene validaciones de fechas y dos tipos de pronóstico; es de tamaño medio y posiblemente tome más de 2 días. | Karla Martín |
+| Comprobable | Es comprobable: basta crear eventos con cierre válido e inválido y revisar el tipo de pronóstico elegido. Faltaría definir qué ocurre si el cierre es exactamente igual al inicio. | Karla Martín |
 
 ### HU03 — Registrarme
 
@@ -111,7 +111,7 @@ _Estado inicial del SP1: todas las historias comienzan en Por hacer._
 |---|---|
 | Nombre | Registrarme |
 | Descripción | Como usuario, quiero registrarme en la plataforma, para poder participar. La HU hace parte de la primera entrega (prioridad alta). |
-| Responsable | Dana Quevedo |
+| Responsable | Daniel Zuluaga |
 | Estimación | 3 puntos de historia |
 | Paso a paso | 1. El usuario abre la opción Registrarme. |
 | | 2. Diligencia sus datos y el identificador. |
@@ -140,7 +140,7 @@ _Estado inicial del SP1: todas las historias comienzan en Por hacer._
 |---|---|
 | Nombre | Iniciar sesión |
 | Descripción | Como usuario, quiero iniciar sesión, para ver mi propia información. La HU hace parte de la primera entrega (prioridad alta). |
-| Responsable | Sebastián Barreto |
+| Responsable | Daniel Zuluaga |
 | Estimación | 3 puntos de historia |
 | Paso a paso | 1. El usuario abre Iniciar sesión. |
 | | 2. Escribe su identificador y contraseña. |
@@ -169,7 +169,7 @@ _Estado inicial del SP1: todas las historias comienzan en Por hacer._
 |---|---|
 | Nombre | Ver torneos y eventos |
 | Descripción | Como usuario, quiero ver los torneos y eventos disponibles, para decidir en cuál participar. La HU hace parte de la primera entrega (prioridad alta). |
-| Responsable | Dana Quevedo |
+| Responsable | Karla Martín |
 | Estimación | 2 puntos de historia |
 | Paso a paso | 1. El usuario inicia sesión y abre Torneos y eventos. |
 | | 2. El sistema lista los torneos con sus eventos. |
@@ -183,13 +183,13 @@ _Estado inicial del SP1: todas las historias comienzan en Por hacer._
 
 | Criterio | Comentario | Realizado por |
 |---|---|---|
-| Completo | En general el detalle y el mockup son completos. Hace falta especificar si se muestran los eventos ya cerrados y en qué orden se listan. | Karla Martín |
-| Consistente | Es consistente: se ve la hora de cierre y el estado abierto o cerrado del evento. No es claro si un evento cerrado se puede seleccionar para ver su detalle. | Karla Martín |
-| Negociable | Es necesaria: el usuario decide aquí en qué evento participar y es la entrada a HU06. | Karla Martín |
-| Valiosa | Es valiosa porque le da al usuario la información para decidir. | Karla Martín |
-| Estimable | Según la descripción y los criterios sí es posible estimar el tiempo (2 puntos). | Karla Martín |
-| Pequeña | Es una HU de consulta, sencilla y con pocos criterios; se puede realizar en menos de 2 días. | Karla Martín |
-| Comprobable | Es comprobable con pocos casos: un evento abierto, uno cerrado y la hora de cierre visible. | Karla Martín |
+| Completo | En general el detalle y el mockup son completos. Hace falta especificar si se muestran los eventos ya cerrados y en qué orden se listan. | Dana Quevedo |
+| Consistente | Es consistente: se ve la hora de cierre y el estado abierto o cerrado del evento. No es claro si un evento cerrado se puede seleccionar para ver su detalle. | Dana Quevedo |
+| Negociable | Es necesaria: el usuario decide aquí en qué evento participar y es la entrada a HU06. | Dana Quevedo |
+| Valiosa | Es valiosa porque le da al usuario la información para decidir. | Dana Quevedo |
+| Estimable | Según la descripción y los criterios sí es posible estimar el tiempo (2 puntos). | Dana Quevedo |
+| Pequeña | Es una HU de consulta, sencilla y con pocos criterios; se puede realizar en menos de 2 días. | Dana Quevedo |
+| Comprobable | Es comprobable con pocos casos: un evento abierto, uno cerrado y la hora de cierre visible. | Dana Quevedo |
 
 ### HU07 — Dar créditos iniciales
 
@@ -197,7 +197,7 @@ _Estado inicial del SP1: todas las historias comienzan en Por hacer._
 |---|---|
 | Nombre | Dar créditos iniciales |
 | Descripción | Como administrador, quiero dar créditos iniciales a los usuarios, para que puedan participar. La HU hace parte de la primera entrega (prioridad alta). |
-| Responsable | Sebastián Barreto |
+| Responsable | Karla Martín |
 | Estimación | 3 puntos de historia |
 | Paso a paso | 1. El administrador abre la lista de usuarios. |
 | | 2. Selecciona un usuario y oprime Asignar. |
@@ -222,4 +222,4 @@ _Estado inicial del SP1: todas las historias comienzan en Por hacer._
 
 ## 6. Fuera del Sprint 1
 
-Quedan en el backlog del producto, para sprints posteriores: hacer pronóstico (HU06), ver saldo y movimientos (HU08), ver mis pronósticos (HU09), registrar resultado (HU10), repartir premios (HU11) y las historias de prioridad media (HU12 a HU15).
+Las demás historias del [Backlog](Backlog) (HU06, HU08 a HU15) se trabajan en el [Sprint 2 Backlog](Sprint-2-Backlog).
