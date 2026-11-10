@@ -48,7 +48,7 @@ Construir una plataforma confiable donde cada pronóstico y cada crédito se pue
 ## 5. Reglas y actividades
 
 **Organización**
-- Reunión de seguimiento 2 veces por semana (15 min).
+- Reunión de seguimiento 1 vez por semana (15 min).
 - Tablero Kanban en Trello, actualizado al empezar y terminar cada tarea.
 
 **Comunicación y decisiones**
