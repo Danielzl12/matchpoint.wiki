@@ -42,10 +42,10 @@ En el Sprint 2 se desarrollan las 15 historias del [Backlog](Backlog), repartida
 
 | Entregable | Estado |
 |---|---|
-| Código fuente en GitHub | En revisión |
+| Código fuente en GitHub | Entregado: https://github.com/Danielzl12/matchpoint (15 HU unidas en main) |
 | Review (video de máximo 8 min con todos los integrantes) | Pendiente |
 | Retrospectiva Starfish (listas «Retro · …» del tablero de Trello; guion en `docs/RETROSPECTIVA.md` del repositorio) | Pendiente |
 
 ## 4. Tecnología
 
-Python, Flask y SQLite. Los créditos se registran en un libro de movimientos que no se puede editar ni borrar; las correcciones se hacen con movimientos nuevos.
+Python y Flask. SQLite en local y Postgres (Supabase) en producción, desplegado en Vercel (ver `docs/DESPLIEGUE.md`). Los créditos se registran en un libro de movimientos que no se puede editar ni borrar; las correcciones se hacen con movimientos nuevos.

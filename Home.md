@@ -44,4 +44,5 @@ En el Sprint 2 se desarrollan las 15 historias (HU01 a HU15).
 | Recurso | URL |
 |---|---|
 | Código fuente | https://github.com/Danielzl12/matchpoint |
-| Tablero de Trello (sprint y retrospectiva Starfish) | https://trello.com/invite/b/6af3a3ca5540df8a436fe079/ATTI22893482d24bb91abf26a9a62d1fa8f1E7457BF9/matchpoint |
+| Tablero de Trello (sprint y retrospectiva Starfish) | https://trello.com/b/LtNyZnp8/matchpoint |
+| Aplicación desplegada (Vercel) | Pendiente de URL |
