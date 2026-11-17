@@ -22,7 +22,7 @@ Para las comunidades deportivas y los organizadores de competencias que hoy admi
 | Daniel Zuluaga | Product Owner |
 | Karla Martín | Scrum Master |
 | Dana Quevedo | Desarrolladora |
-| Sebastián Barreto | Desarrollador (HU08 a HU11 y rediseño de la interfaz UI/UX) |
+| Sebastián Barreto | Desarrollador |
 
 ## Objetivos del proyecto
 
