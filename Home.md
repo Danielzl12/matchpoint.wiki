@@ -22,7 +22,7 @@ Para las comunidades deportivas y los organizadores de competencias que hoy admi
 | Daniel Zuluaga | Product Owner |
 | Karla Martín | Scrum Master |
 | Dana Quevedo | Desarrolladora |
-| Sebastián Barreto | Desarrollador |
+| Sebastián Barreto | Desarrollador (HU08 a HU11 y rediseño de la interfaz UI/UX) |
 
 ## Objetivos del proyecto
 
@@ -45,4 +45,4 @@ En el Sprint 2 se desarrollan las 15 historias (HU01 a HU15).
 |---|---|
 | Código fuente | https://github.com/Danielzl12/matchpoint |
 | Tablero de Trello (sprint y retrospectiva Starfish) | https://trello.com/b/LtNyZnp8/matchpoint |
-| Aplicación desplegada (Vercel) | Pendiente de URL |
+| Aplicación desplegada (Vercel) | https://matchpoint-red.vercel.app |

@@ -15,7 +15,7 @@ En el Sprint 2 se desarrollan las 15 historias del [Backlog](Backlog), repartida
 |---|---|
 | Daniel Zuluaga | HU01, HU02, HU03, HU04 |
 | Karla Martín | HU05, HU06, HU07 |
-| Sebastián Barreto | HU08, HU09, HU10, HU11 |
+| Sebastián Barreto | HU08, HU09, HU10, HU11 y rediseño de la interfaz (UI/UX) |
 | Dana Quevedo | HU12, HU13, HU14, HU15 |
 
 ## 2. Detalle
@@ -37,6 +37,13 @@ En el Sprint 2 se desarrollan las 15 historias del [Backlog](Backlog), repartida
 | HU13 | Corregir resultado | Dana Quevedo | `app/correcciones.py` | En revisión |
 | HU14 | Corregir saldo | Dana Quevedo | `app/correcciones.py` | En revisión |
 | HU15 | Reportes | Dana Quevedo | `app/reportes.py` | En revisión |
+
+### Trabajo transversal
+
+| Tarea | Responsable | Archivos | Estado |
+|---|---|---|---|
+| Rediseño de la interfaz (UI/UX): diseño simple en blanco y celeste, menú con enlace activo, tablas y formularios adaptados a celular | Sebastián Barreto | `app/static/style.css` y plantillas `app/templates/` | Entregado (PR #10) |
+| Despliegue en Vercel con Supabase (Postgres) | Daniel Zuluaga | `api/index.py`, `vercel.json`, `app/db.py` | Entregado: https://matchpoint-red.vercel.app |
 
 ## 3. Entregables del Sprint 2
 
