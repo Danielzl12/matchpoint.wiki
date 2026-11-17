@@ -51,7 +51,7 @@ En el Sprint 2 se desarrollan las 15 historias del [Backlog](Backlog), repartida
 |---|---|
 | Código fuente en GitHub | Entregado: https://github.com/Danielzl12/matchpoint (15 HU unidas en main) |
 | Review (video de máximo 8 min con todos los integrantes) | Pendiente |
-| Retrospectiva Starfish (listas «Retro · …» del tablero de Trello; guion en `docs/RETROSPECTIVA.md` del repositorio) | Pendiente |
+| Retrospectiva Starfish (ver [Retrospectiva Sprint 2](Retrospectiva-Sprint-2) y el tablero de Trello) | Realizada |
 
 ## 4. Tecnología
 
