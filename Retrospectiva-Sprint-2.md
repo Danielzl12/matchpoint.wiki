@@ -4,7 +4,7 @@
 
 Es el último sprint del proyecto. Usamos la técnica **Starfish**, con cinco categorías: empezar a hacer, dejar de hacer, seguir haciendo, hacer más y hacer menos. Las tarjetas están en las listas «Retro · …» del [tablero de Trello](https://trello.com/b/LtNyZnp8/matchpoint).
 
-**Video de la retrospectiva (2 min):** [Ver video](https://github.com/Danielzl12/matchpoint/blob/main/docs/Retrospectiva-Sprint-2.mp4)
+**Video de la retrospectiva (2 min):** [Ver video](https://youtu.be/u1HXRlLExME)
 
 ![Starfish del Sprint 2](Starfish-Retrospectiva.png)
 
