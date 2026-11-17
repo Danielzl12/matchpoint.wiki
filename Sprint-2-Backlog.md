@@ -9,6 +9,15 @@
 
 En el Sprint 2 se desarrollan las 15 historias del [Backlog](Backlog), repartidas entre los cuatro integrantes. Cada persona trabaja en sus propios archivos para evitar conflictos al unir el código.
 
+## Resumen del sprint
+
+| Meta | Resultado |
+|---|---|
+| Historias terminadas | 15 de 15 (HU01 a HU15) |
+| Aplicación desplegada | Sí: Vercel con base de datos en Supabase (Postgres) |
+| Pruebas | 35 pruebas automáticas y verificación de las 15 historias en la aplicación desplegada |
+| Retrospectiva | Realizada con Starfish (ver [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)) |
+
 ## 1. Reparto de historias
 
 | Integrante | Historias |
@@ -22,21 +31,21 @@ En el Sprint 2 se desarrollan las 15 historias del [Backlog](Backlog), repartida
 
 | ID | Nombre | Responsable | Archivo | Estado |
 |---|---|---|---|---|
-| HU01 | Crear torneo | Daniel Zuluaga | `app/torneos.py` | En revisión |
-| HU02 | Programar evento | Daniel Zuluaga | `app/torneos.py` | En revisión |
-| HU03 | Registrarme | Daniel Zuluaga | `app/auth.py` | En revisión |
-| HU04 | Iniciar sesión | Daniel Zuluaga | `app/auth.py` | En revisión |
-| HU05 | Ver torneos y eventos | Karla Martín | `app/participar.py` | En revisión |
-| HU06 | Hacer pronóstico | Karla Martín | `app/participar.py` | En revisión |
-| HU07 | Asignar créditos | Karla Martín | `app/creditos.py` | En revisión |
-| HU08 | Ver saldo y movimientos | Sebastián Barreto | `app/consultas.py` | En revisión |
-| HU09 | Ver mis pronósticos | Sebastián Barreto | `app/consultas.py` | En revisión |
-| HU10 | Registrar resultado | Sebastián Barreto | `app/resultados.py` | En revisión |
-| HU11 | Repartir premios | Sebastián Barreto | `app/resultados.py + ledger.py` | En revisión |
-| HU12 | Cancelar evento | Dana Quevedo | `app/correcciones.py` | En revisión |
-| HU13 | Corregir resultado | Dana Quevedo | `app/correcciones.py` | En revisión |
-| HU14 | Corregir saldo | Dana Quevedo | `app/correcciones.py` | En revisión |
-| HU15 | Reportes | Dana Quevedo | `app/reportes.py` | En revisión |
+| HU01 | Crear torneo | Daniel Zuluaga | `app/torneos.py` | Hecho |
+| HU02 | Programar evento | Daniel Zuluaga | `app/torneos.py` | Hecho |
+| HU03 | Registrarme | Daniel Zuluaga | `app/auth.py` | Hecho |
+| HU04 | Iniciar sesión | Daniel Zuluaga | `app/auth.py` | Hecho |
+| HU05 | Ver torneos y eventos | Karla Martín | `app/participar.py` | Hecho |
+| HU06 | Hacer pronóstico | Karla Martín | `app/participar.py` | Hecho |
+| HU07 | Asignar créditos | Karla Martín | `app/creditos.py` | Hecho |
+| HU08 | Ver saldo y movimientos | Sebastián Barreto | `app/consultas.py` | Hecho |
+| HU09 | Ver mis pronósticos | Sebastián Barreto | `app/consultas.py` | Hecho |
+| HU10 | Registrar resultado | Sebastián Barreto | `app/resultados.py` | Hecho |
+| HU11 | Repartir premios | Sebastián Barreto | `app/resultados.py + ledger.py` | Hecho |
+| HU12 | Cancelar evento | Dana Quevedo | `app/correcciones.py` | Hecho |
+| HU13 | Corregir resultado | Dana Quevedo | `app/correcciones.py` | Hecho |
+| HU14 | Corregir saldo | Dana Quevedo | `app/correcciones.py` | Hecho |
+| HU15 | Reportes | Dana Quevedo | `app/reportes.py` | Hecho |
 
 ### Trabajo transversal
 
@@ -44,13 +53,16 @@ En el Sprint 2 se desarrollan las 15 historias del [Backlog](Backlog), repartida
 |---|---|---|---|
 | Rediseño de la interfaz (UI/UX): diseño simple en blanco y celeste, menú con enlace activo, tablas y formularios adaptados a celular | Sebastián Barreto | `app/static/style.css` y plantillas `app/templates/` | Entregado (PR #10) |
 | Despliegue en Vercel con Supabase (Postgres) | Daniel Zuluaga | `api/index.py`, `vercel.json`, `app/db.py` | Entregado: https://matchpoint-red.vercel.app |
+| Pruebas de funcionamiento: pruebas automáticas y verificación de las 15 historias en la aplicación desplegada (registro, pronósticos, resultados, cancelaciones, correcciones y reportes) | Equipo | `tests/` | Realizado |
+| Documentación para la evaluación: README con enlaces, equipo, historias y reglas supuestas | Daniel Zuluaga | `README.md` | Entregado |
 
 ## 3. Entregables del Sprint 2
 
 | Entregable | Estado |
 |---|---|
 | Código fuente en GitHub | Entregado: https://github.com/Danielzl12/matchpoint (15 HU unidas en main) |
-| Review (video de máximo 8 min con todos los integrantes) | Pendiente |
+| Aplicación desplegada | Entregado: https://matchpoint-red.vercel.app |
+| Review (video de máximo 8 min con todos los integrantes) | Realizado |
 | Retrospectiva Starfish (ver [Retrospectiva Sprint 2](Retrospectiva-Sprint-2) y el tablero de Trello) | Realizada |
 
 ## 4. Tecnología
