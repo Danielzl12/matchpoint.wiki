@@ -479,3 +479,9 @@ Las demás historias del [Backlog](Backlog) (HU06, HU08 a HU15) se trabajan en e
 | Estimable | Se puede estimar, aunque hay incertidumbre por el contenido de los reportes (5 puntos). | Daniel Zuluaga |
 | Pequeña | Tiene tres reportes; puede tomar más de 2 días y podría dividirse por reporte. | Daniel Zuluaga |
 | Comprobable | Es comprobable creando un saldo que no cuadra y verificando que aparece. | Daniel Zuluaga |
+
+## 6. Entregables del Sprint 1
+
+| Entregable | Estado |
+|---|---|
+| Retrospectiva Starfish con video de 2 min (ver [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)) | Realizada: [Ver video](https://youtu.be/u1HXRlLExME) |

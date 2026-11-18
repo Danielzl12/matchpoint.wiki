@@ -18,7 +18,6 @@ En el [Sprint 1](Sprint-1-Backlog) se construyeron las 15 historias del [Backlog
 | Aplicación desplegada | Sí: https://matchpoint-red.vercel.app |
 | Base de datos en la nube | Sí: Postgres en Supabase |
 | Pruebas | 35 pruebas automáticas y verificación de las 15 historias en la aplicación desplegada |
-| Retrospectiva | Realizada con Starfish (ver [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)) |
 
 ## 2. Reparto y estado
 
@@ -38,7 +37,6 @@ En el [Sprint 1](Sprint-1-Backlog) se construyeron las 15 historias del [Backlog
 | Código fuente en GitHub | Entregado: https://github.com/Danielzl12/matchpoint |
 | Aplicación desplegada | Entregado: https://matchpoint-red.vercel.app |
 | Review (video de máximo 8 min con todos los integrantes) | Realizado |
-| Retrospectiva Starfish (ver [Retrospectiva Sprint 2](Retrospectiva-Sprint-2) y el tablero de Trello) | Realizada |
 
 ## 4. Tecnología
 

@@ -1,12 +1,12 @@
-# Retrospectiva del Sprint 2 — Starfish
+# Retrospectiva del Sprint 1 — Starfish
 
 **Equipo:** Equipo 3 · **Facilita:** Karla Martín (Scrum Master) · **Participan:** Daniel Zuluaga, Dana Quevedo, Sebastián Barreto
 
-Es el último sprint del proyecto. Usamos la técnica **Starfish**, con cinco categorías: empezar a hacer, dejar de hacer, seguir haciendo, hacer más y hacer menos. Las tarjetas están en las listas «Retro · …» del [tablero de Trello](https://trello.com/b/LtNyZnp8/matchpoint).
+Cerramos el Sprint 1 con una retrospectiva. Usamos la técnica **Starfish**, con cinco categorías: empezar a hacer, dejar de hacer, seguir haciendo, hacer más y hacer menos. Las tarjetas están en las listas «Retro · …» del [tablero de Trello](https://trello.com/b/LtNyZnp8/matchpoint).
 
 **Video de la retrospectiva (2 min):** [Ver video](https://youtu.be/u1HXRlLExME)
 
-![Starfish del Sprint 2](Starfish-Retrospectiva.png)
+![Starfish del Sprint 1](Starfish-Retrospectiva.png)
 
 ## Acuerdos para próximos proyectos
 

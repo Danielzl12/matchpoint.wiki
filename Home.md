@@ -14,7 +14,7 @@ Para las comunidades deportivas y los organizadores de competencias que hoy admi
 | [Sprint 1 Backlog](Sprint-1-Backlog) | Las 15 historias con responsable, estimación, detalle, mockups y revisión. |
 | [Sprint 2 Backlog](Sprint-2-Backlog) | Rediseño de la interfaz, despliegue en Vercel con Supabase, pruebas y entregables. |
 | [Canvas de Equipo](Canvas-de-Equipo) | Propósito, metas, roles, valores y reglas de trabajo del equipo. |
-| [Retrospectiva Sprint 2](Retrospectiva-Sprint-2) | Starfish del último sprint y acuerdos para próximos proyectos. |
+| [Retrospectiva Sprint 1](Retrospectiva-Sprint-1) | Starfish del Sprint 1, video y acuerdos para próximos proyectos. |
 
 ## Equipo
 
