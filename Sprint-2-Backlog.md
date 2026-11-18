@@ -5,62 +5,37 @@
 | Enlace | URL |
 |---|---|
 | Código fuente | https://github.com/Danielzl12/matchpoint |
-| Tablero de Trello (sprint y retrospectiva Starfish) | https://trello.com/b/LtNyZnp8/matchpoint |
+| Tablero de Trello | https://trello.com/b/LtNyZnp8/matchpoint |
+| Aplicación desplegada | https://matchpoint-red.vercel.app |
 
-En el Sprint 2 se desarrollan las 15 historias del [Backlog](Backlog), repartidas entre los cuatro integrantes. Cada persona trabaja en sus propios archivos para evitar conflictos al unir el código.
+En el [Sprint 1](Sprint-1-Backlog) se construyeron las 15 historias del [Backlog](Backlog). El Sprint 2 lleva MatchPoint a producción y mejora su interfaz: despliegue en Vercel, base de datos en Supabase y rediseño de la experiencia de usuario (UI/UX).
 
-## Resumen del sprint
+## 1. Resumen del sprint
 
 | Meta | Resultado |
 |---|---|
-| Historias terminadas | 15 de 15 (HU01 a HU15) |
-| Aplicación desplegada | Sí: Vercel con base de datos en Supabase (Postgres) |
+| Interfaz rediseñada (UI/UX) | Diseño simple en blanco y celeste, adaptado a celular |
+| Aplicación desplegada | Sí: https://matchpoint-red.vercel.app |
+| Base de datos en la nube | Sí: Postgres en Supabase |
 | Pruebas | 35 pruebas automáticas y verificación de las 15 historias en la aplicación desplegada |
 | Retrospectiva | Realizada con Starfish (ver [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)) |
 
-## 1. Reparto de historias
-
-| Integrante | Historias |
-|---|---|
-| Daniel Zuluaga | HU01, HU02, HU03, HU04 |
-| Karla Martín | HU05, HU06, HU07 |
-| Sebastián Barreto | HU08, HU09, HU10, HU11 y rediseño de la interfaz (UI/UX) |
-| Dana Quevedo | HU12, HU13, HU14, HU15 |
-
-## 2. Detalle
-
-| ID | Nombre | Responsable | Archivo | Estado |
-|---|---|---|---|---|
-| HU01 | Crear torneo | Daniel Zuluaga | `app/torneos.py` | Hecho |
-| HU02 | Programar evento | Daniel Zuluaga | `app/torneos.py` | Hecho |
-| HU03 | Registrarme | Daniel Zuluaga | `app/auth.py` | Hecho |
-| HU04 | Iniciar sesión | Daniel Zuluaga | `app/auth.py` | Hecho |
-| HU05 | Ver torneos y eventos | Karla Martín | `app/participar.py` | Hecho |
-| HU06 | Hacer pronóstico | Karla Martín | `app/participar.py` | Hecho |
-| HU07 | Asignar créditos | Karla Martín | `app/creditos.py` | Hecho |
-| HU08 | Ver saldo y movimientos | Sebastián Barreto | `app/consultas.py` | Hecho |
-| HU09 | Ver mis pronósticos | Sebastián Barreto | `app/consultas.py` | Hecho |
-| HU10 | Registrar resultado | Sebastián Barreto | `app/resultados.py` | Hecho |
-| HU11 | Repartir premios | Sebastián Barreto | `app/resultados.py + ledger.py` | Hecho |
-| HU12 | Cancelar evento | Dana Quevedo | `app/correcciones.py` | Hecho |
-| HU13 | Corregir resultado | Dana Quevedo | `app/correcciones.py` | Hecho |
-| HU14 | Corregir saldo | Dana Quevedo | `app/correcciones.py` | Hecho |
-| HU15 | Reportes | Dana Quevedo | `app/reportes.py` | Hecho |
-
-### Trabajo transversal
+## 2. Reparto y estado
 
 | Tarea | Responsable | Archivos | Estado |
 |---|---|---|---|
-| Rediseño de la interfaz (UI/UX): diseño simple en blanco y celeste, menú con enlace activo, tablas y formularios adaptados a celular | Sebastián Barreto | `app/static/style.css` y plantillas `app/templates/` | Entregado (PR #10) |
-| Despliegue en Vercel con Supabase (Postgres) | Daniel Zuluaga | `api/index.py`, `vercel.json`, `app/db.py` | Entregado: https://matchpoint-red.vercel.app |
-| Pruebas de funcionamiento: pruebas automáticas y verificación de las 15 historias en la aplicación desplegada (registro, pronósticos, resultados, cancelaciones, correcciones y reportes) | Equipo | `tests/` | Realizado |
-| Documentación para la evaluación: README con enlaces, equipo, historias y reglas supuestas | Daniel Zuluaga | `README.md` | Entregado |
+| Rediseño de la interfaz (UI/UX): encabezado celeste, menú con enlace activo, formularios, tablas y botones adaptados a celular | Sebastián Barreto | `app/static/style.css` y plantillas `app/templates/` | Hecho |
+| Base de datos en Supabase (Postgres): esquema, rol de la aplicación y seguridad por tabla | Daniel Zuluaga | `app/esquema_postgres.sql` | Hecho |
+| Compatibilidad SQLite (local) y Postgres (producción) | Daniel Zuluaga | `app/db.py` | Hecho |
+| Despliegue en Vercel | Daniel Zuluaga | `api/index.py`, `vercel.json` | Hecho |
+| Pruebas en la aplicación desplegada: registro, pronósticos, resultados, cancelaciones, correcciones y reportes | Equipo | `tests/` | Hecho |
+| Documentación para la evaluación: README y guía de despliegue | Daniel Zuluaga | `README.md`, `docs/DESPLIEGUE.md` | Hecho |
 
 ## 3. Entregables del Sprint 2
 
 | Entregable | Estado |
 |---|---|
-| Código fuente en GitHub | Entregado: https://github.com/Danielzl12/matchpoint (15 HU unidas en main) |
+| Código fuente en GitHub | Entregado: https://github.com/Danielzl12/matchpoint |
 | Aplicación desplegada | Entregado: https://matchpoint-red.vercel.app |
 | Review (video de máximo 8 min con todos los integrantes) | Realizado |
 | Retrospectiva Starfish (ver [Retrospectiva Sprint 2](Retrospectiva-Sprint-2) y el tablero de Trello) | Realizada |

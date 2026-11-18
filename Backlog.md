@@ -9,7 +9,7 @@ Este backlog contiene las 15 historias de usuario (HU01 a HU15) del [Mapa de his
 
 - **Prioridad:** Alta = primera entrega, Media = se hará después.
 - **Estado:** Pendiente, En progreso, En revisión o Terminada.
-- **Alcance:** las 15 historias se desarrollan en el [Sprint 2](Sprint-2-Backlog); la prioridad solo indica el orden de entrega.
+- **Alcance:** las 15 historias se desarrollan en el [Sprint 1](Sprint-1-Backlog); la prioridad solo indica el orden de entrega.
 - **Seguimiento:** el avance de cada historia se ve en el [tablero de Trello](https://trello.com/b/LtNyZnp8/matchpoint).
 
 ## 2. Resumen

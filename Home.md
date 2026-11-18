@@ -11,8 +11,8 @@ Para las comunidades deportivas y los organizadores de competencias que hoy admi
 |---|---|
 | [Mapa de historias de usuario](Mapa-de-historias-de-usuario) | Recorrido de cada persona en MatchPoint y las 15 historias de usuario organizadas en dos entregas. |
 | [Backlog](Backlog) | Lista priorizada de las historias HU01 a HU15, con prioridad y criterios de aceptación. |
-| [Sprint 1 Backlog](Sprint-1-Backlog) | Historias del Sprint 1 con responsable, estimación, detalle, mockups y revisión. |
-| [Sprint 2 Backlog](Sprint-2-Backlog) | Reparto de las 15 historias, archivos de código, tablero y entregables del Sprint 2. |
+| [Sprint 1 Backlog](Sprint-1-Backlog) | Las 15 historias con responsable, estimación, detalle, mockups y revisión. |
+| [Sprint 2 Backlog](Sprint-2-Backlog) | Rediseño de la interfaz, despliegue en Vercel con Supabase, pruebas y entregables. |
 | [Canvas de Equipo](Canvas-de-Equipo) | Propósito, metas, roles, valores y reglas de trabajo del equipo. |
 | [Retrospectiva Sprint 2](Retrospectiva-Sprint-2) | Starfish del último sprint y acuerdos para próximos proyectos. |
 
@@ -38,7 +38,7 @@ Para las comunidades deportivas y los organizadores de competencias que hoy admi
 | Primera entrega | Entrar, organizar torneos, participar, publicar resultados y consultar | HU01 a HU11 (prioridad alta) |
 | Después | Cancelaciones, correcciones y reportes | HU12 a HU15 (prioridad media) |
 
-En el Sprint 2 se desarrollan las 15 historias (HU01 a HU15).
+En el Sprint 1 se desarrollan las 15 historias (HU01 a HU15). El Sprint 2 se dedica al despliegue y al rediseño de la interfaz.
 
 ## Enlaces
 

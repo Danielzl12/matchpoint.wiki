@@ -4,7 +4,7 @@
 
 **Enlace al tablero del Sprint 1:** https://trello.com/b/LtNyZnp8/matchpoint
 
-Para el Sprint 1 se priorizaron las historias de la primera entrega que habilitan el resto del flujo: entrar a la plataforma (HU03, HU04), organizar torneos y eventos (HU01, HU02), ver lo disponible (HU05) y dar créditos iniciales (HU07). Las demás historias del [Backlog](Backlog) del producto quedan para sprints posteriores.
+El Sprint 1 reúne las 15 historias del [Backlog](Backlog) (HU01 a HU15): entrar a la plataforma (HU03, HU04), organizar torneos y eventos (HU01, HU02, HU12), participar (HU05, HU06, HU07), consultar (HU08, HU09), publicar resultados y premios (HU10, HU11, HU13) y controlar (HU14, HU15). Cada persona trabajó en sus propios archivos para evitar conflictos al unir el código.
 
 ## 1. Convenciones
 
@@ -17,7 +17,7 @@ Para el Sprint 1 se priorizaron las historias de la primera entrega que habilita
 
 | Sprint | Enfoque | Historias | Puntos |
 |---|---|---|---|
-| Sprint 1 | Entrar, organizar torneos y eventos, ver lo disponible y dar créditos iniciales | 6 (HU01, HU02, HU03, HU04, HU05 y HU07) | 21 |
+| Sprint 1 | Construcción de las 15 historias del Product Backlog | 15 (HU01 a HU15) | 63 |
 
 ## 3. Listado de HU del Sprint 1
 
@@ -28,16 +28,25 @@ Para el Sprint 1 se priorizaron las historias de la primera entrega que habilita
 | HU03 | Registrarme | Como usuario, quiero registrarme en la plataforma, para poder participar. | Daniel Zuluaga | 3 |
 | HU04 | Iniciar sesión | Como usuario, quiero iniciar sesión, para ver mi propia información. | Daniel Zuluaga | 3 |
 | HU05 | Ver torneos y eventos | Como usuario, quiero ver los torneos y eventos disponibles, para decidir en cuál participar. | Karla Martín | 2 |
+| HU06 | Hacer pronóstico | Como usuario, quiero hacer mi pronóstico antes de la hora de cierre, para participar en el evento. | Karla Martín | 5 |
 | HU07 | Dar créditos iniciales | Como administrador, quiero dar créditos iniciales a los usuarios, para que puedan participar. | Karla Martín | 3 |
-| | | | **Total del sprint** | **21** |
+| HU08 | Ver saldo y movimientos | Como usuario, quiero ver mi saldo y mis movimientos, para saber cuántos créditos tengo. | Sebastián Barreto | 3 |
+| HU09 | Ver mis pronósticos | Como usuario, quiero ver mis pronósticos y sus resultados, para saber si gané. | Sebastián Barreto | 3 |
+| HU10 | Registrar resultado | Como administrador, quiero registrar el resultado oficial de un evento, para definir los ganadores. | Sebastián Barreto | 5 |
+| HU11 | Repartir premios | Como administrador, quiero repartir los premios de un evento, para darle sus créditos a los ganadores. | Sebastián Barreto | 8 |
+| HU12 | Cancelar evento | Como administrador, quiero cancelar un evento, para devolver los créditos a quienes participaron. | Dana Quevedo | 5 |
+| HU13 | Corregir resultado | Como administrador, quiero corregir un resultado equivocado, para que los premios queden bien. | Dana Quevedo | 5 |
+| HU14 | Corregir saldo | Como administrador, quiero corregir el saldo de un usuario indicando el motivo, para arreglar errores. | Dana Quevedo | 3 |
+| HU15 | Revisar reportes | Como administrador, quiero ver reportes de torneos, participación y saldos, para detectar errores y atender reclamos. | Dana Quevedo | 5 |
+| | | | **Total del sprint** | **63** |
 
 ## 4. Tablero del sprint backlog
 
-_Estado inicial del SP1: todas las historias comienzan en Por hacer._
+_Estado final del Sprint 1: todas las historias terminadas._
 
 | Por hacer | En progreso | En revisión | Hecho |
 |---|---|---|---|
-| HU01 Crear torneo · 5 pts · Daniel<br>HU02 Programar evento · 5 pts · Daniel<br>HU03 Registrarme · 3 pts · Daniel<br>HU04 Iniciar sesión · 3 pts · Daniel<br>HU05 Ver torneos y eventos · 2 pts · Karla<br>HU07 Dar créditos iniciales · 3 pts · Karla | | | |
+| | | | HU01 Crear torneo · 5 pts · Daniel<br>HU02 Programar evento · 5 pts · Daniel<br>HU03 Registrarme · 3 pts · Daniel<br>HU04 Iniciar sesión · 3 pts · Daniel<br>HU05 Ver torneos y eventos · 2 pts · Karla<br>HU06 Hacer pronóstico · 5 pts · Karla<br>HU07 Dar créditos iniciales · 3 pts · Karla<br>HU08 Ver saldo y movimientos · 3 pts · Sebastián<br>HU09 Ver mis pronósticos · 3 pts · Sebastián<br>HU10 Registrar resultado · 5 pts · Sebastián<br>HU11 Repartir premios · 8 pts · Sebastián<br>HU12 Cancelar evento · 5 pts · Dana<br>HU13 Corregir resultado · 5 pts · Dana<br>HU14 Corregir saldo · 3 pts · Dana<br>HU15 Revisar reportes · 5 pts · Dana |
 
 ## 5. Detalle de cada historia de usuario
 
@@ -59,7 +68,7 @@ _Estado inicial del SP1: todas las historias comienzan en Por hacer._
 | | · Al guardar, el torneo y sus equipos quedan registrados y el sistema confirma la operación. |
 | | · Si se intenta agregar un equipo repetido, el sistema avisa y no lo agrega. |
 | | · Si un usuario que no es administrador intenta crear un torneo, el sistema no se lo permite. |
-| Mockups | ![Mockup HU01](https://github.com/Danielzl12/matchpoint/raw/main/Mockup-HU01.png) |
+| Mockups | ![Mockup HU01](Mockup-HU01.png) |
 
 **Revisión**
 
@@ -91,7 +100,7 @@ _Estado inicial del SP1: todas las historias comienzan en Por hacer._
 | | · El evento se asocia a un torneo existente. |
 | | · Si la hora de cierre no es anterior al inicio, el sistema no guarda el evento y muestra un mensaje. |
 | | · Al guardar, el evento queda visible para los usuarios con su hora de cierre. |
-| Mockups | ![Mockup HU02](https://github.com/Danielzl12/matchpoint/raw/main/Mockup-HU02.png) |
+| Mockups | ![Mockup HU02](Mockup-HU02.png) |
 
 **Revisión**
 
@@ -120,7 +129,7 @@ _Estado inicial del SP1: todas las historias comienzan en Por hacer._
 | Criterios de aceptación | · No pueden existir dos usuarios con el mismo identificador. |
 | | · Si el identificador ya existe, el sistema muestra un mensaje y no crea la cuenta. |
 | | · Al registrarse con éxito, el usuario puede iniciar sesión. |
-| Mockups | ![Mockup HU03](https://github.com/Danielzl12/matchpoint/raw/main/Mockup-HU03.png) |
+| Mockups | ![Mockup HU03](Mockup-HU03.png) |
 
 **Revisión**
 
@@ -149,7 +158,7 @@ _Estado inicial del SP1: todas las historias comienzan en Por hacer._
 | Criterios de aceptación | · Cada usuario solo ve sus propios datos. |
 | | · Con credenciales correctas, el usuario entra a la plataforma. |
 | | · Con credenciales incorrectas, el sistema muestra un mensaje y no permite el acceso. |
-| Mockups | ![Mockup HU04](https://github.com/Danielzl12/matchpoint/raw/main/Mockup-HU04.png) |
+| Mockups | ![Mockup HU04](Mockup-HU04.png) |
 
 **Revisión**
 
@@ -177,7 +186,7 @@ _Estado inicial del SP1: todas las historias comienzan en Por hacer._
 | Criterios de aceptación | · Se ve la hora de cierre y si el evento está abierto o cerrado. |
 | | · Se listan los torneos con sus eventos disponibles. |
 | | · Cada evento muestra su estado (abierto o cerrado) de forma visible. |
-| Mockups | ![Mockup HU05](https://github.com/Danielzl12/matchpoint/raw/main/Mockup-HU05.png) |
+| Mockups | ![Mockup HU05](Mockup-HU05.png) |
 
 **Revisión**
 
@@ -190,6 +199,24 @@ _Estado inicial del SP1: todas las historias comienzan en Por hacer._
 | Estimable | Según la descripción y los criterios sí es posible estimar el tiempo (2 puntos). | Dana Quevedo |
 | Pequeña | Es una HU de consulta, sencilla y con pocos criterios; se puede realizar en menos de 2 días. | Dana Quevedo |
 | Comprobable | Es comprobable con pocos casos: un evento abierto, uno cerrado y la hora de cierre visible. | Dana Quevedo |
+
+### HU06 — Hacer pronóstico
+
+| Identificador | HU06 |
+|---|---|
+| Nombre | Hacer pronóstico |
+| Descripción | Como usuario, quiero hacer mi pronóstico antes de la hora de cierre, para participar en el evento. La HU es de prioridad alta en el Product Backlog. |
+| Responsable | Karla Martín |
+| Estimación | 5 puntos de historia |
+| Paso a paso | 1. El usuario inicia sesión y abre Torneos y eventos. |
+| | 2. Elige un evento abierto y selecciona su pronóstico. |
+| | 3. Oprime Confirmar pronóstico. |
+| | 4. El sistema valida el cierre, el saldo y que no exista un pronóstico previo; descuenta el costo y lo registra en los movimientos. |
+| Criterios de aceptación | · No se acepta el pronóstico después de la hora de cierre. |
+| | · No se acepta si el usuario no tiene créditos suficientes. |
+| | · Si el usuario da doble clic, el costo se cobra una sola vez. |
+| | · Cada usuario hace un solo pronóstico por evento. |
+| | · El cobro queda registrado en los movimientos del usuario. |
 
 ### HU07 — Dar créditos iniciales
 
@@ -206,7 +233,7 @@ _Estado inicial del SP1: todas las historias comienzan en Por hacer._
 | Criterios de aceptación | · Cada asignación de créditos queda registrada en el historial del usuario. |
 | | · La asignación queda sumada al saldo del usuario. |
 | | · El administrador confirma la operación antes de asignar los créditos. |
-| Mockups | ![Mockup HU07](https://github.com/Danielzl12/matchpoint/raw/main/Mockup-HU07.png) |
+| Mockups | ![Mockup HU07](Mockup-HU07.png) |
 
 **Revisión**
 
@@ -223,3 +250,232 @@ _Estado inicial del SP1: todas las historias comienzan en Por hacer._
 ## 6. Fuera del Sprint 1
 
 Las demás historias del [Backlog](Backlog) (HU06, HU08 a HU15) se trabajan en el [Sprint 2 Backlog](Sprint-2-Backlog).
+
+### HU08 — Ver saldo y movimientos
+
+| Identificador | HU08 |
+|---|---|
+| Nombre | Ver saldo y movimientos |
+| Descripción | Como usuario, quiero ver mi saldo y mis movimientos, para saber cuántos créditos tengo. La HU es de prioridad alta en el Product Backlog. |
+| Responsable | Sebastián Barreto |
+| Estimación | 3 puntos de historia |
+| Paso a paso | 1. El usuario inicia sesión y abre Mi saldo. |
+| | 2. El sistema muestra el saldo actual. |
+| | 3. El usuario revisa la lista de movimientos que explica su saldo. |
+| Criterios de aceptación | · El saldo coincide con la suma de los movimientos. |
+| | · Se muestra el saldo actual y la lista de movimientos del usuario. |
+| | · El usuario solo ve su propio saldo y sus propios movimientos. |
+| Mockups | ![Mockup HU08](Mockup-HU08.png) |
+
+**Revisión**
+
+| Criterio | Comentario | Realizado por |
+|---|---|---|
+| Completo | En general el detalle y el mockup son completos. Hace falta especificar si los movimientos se muestran paginados o en un orden definido. | Sebastián Barreto |
+| Consistente | Es consistente: el saldo coincide con la suma de los movimientos. No es claro qué ve el usuario si no tiene movimientos. | Sebastián Barreto |
+| Negociable | Es necesaria para la transparencia del libro mayor que plantea la visión del producto. | Sebastián Barreto |
+| Valiosa | Es valiosa porque el usuario puede comprobar cuántos créditos tiene y por qué. | Sebastián Barreto |
+| Estimable | Según la descripción y los criterios sí es posible estimar el tiempo (3 puntos). | Sebastián Barreto |
+| Pequeña | Es una HU de consulta y se puede realizar en cerca de 2 días. | Sebastián Barreto |
+| Comprobable | Es comprobable: se compara el saldo con la suma de los movimientos. Falta definir qué ocurre si no coinciden (se relaciona con HU15). | Sebastián Barreto |
+
+### HU09 — Ver mis pronósticos
+
+| Identificador | HU09 |
+|---|---|
+| Nombre | Ver mis pronósticos |
+| Descripción | Como usuario, quiero ver mis pronósticos y sus resultados, para saber si gané. La HU es de prioridad alta en el Product Backlog. |
+| Responsable | Sebastián Barreto |
+| Estimación | 3 puntos de historia |
+| Paso a paso | 1. El usuario inicia sesión y abre Mis pronósticos. |
+| | 2. El sistema lista sus pronósticos con el evento y su estado. |
+| | 3. El usuario revisa si cada pronóstico está pendiente, acertado o fallado. |
+| Criterios de aceptación | · Cada pronóstico dice si está pendiente, acertado o fallado. |
+| | · Se listan los pronósticos del usuario con el evento al que corresponden. |
+| | · Cuando el administrador registra el resultado, el estado del pronóstico se actualiza. |
+| Mockups | ![Mockup HU09](Mockup-HU09.png) |
+
+**Revisión**
+
+| Criterio | Comentario | Realizado por |
+|---|---|---|
+| Completo | El detalle y el mockup son completos. Hace falta especificar qué datos del pronóstico se muestran además del estado (valor, evento, fecha). | Dana Quevedo |
+| Consistente | Es consistente con el backlog: cada pronóstico es pendiente, acertado o fallado. Depende de que el pronóstico (HU06) y el resultado (HU10) existan. | Dana Quevedo |
+| Negociable | Es necesaria para cerrar el ciclo de participación del usuario. | Dana Quevedo |
+| Valiosa | Es valiosa porque responde a la pregunta del usuario: si ganó. | Dana Quevedo |
+| Estimable | Se puede estimar con la descripción y los criterios (3 puntos). | Dana Quevedo |
+| Pequeña | Es una HU de consulta sencilla y se puede realizar en menos de 2 días. | Dana Quevedo |
+| Comprobable | Es comprobable con los tres estados. Falta saber qué estado se muestra si el evento se cancela (HU12). | Dana Quevedo |
+
+### HU10 — Registrar resultado
+
+| Identificador | HU10 |
+|---|---|
+| Nombre | Registrar resultado |
+| Descripción | Como administrador, quiero registrar el resultado oficial de un evento, para definir los ganadores. La HU es de prioridad alta en el Product Backlog. |
+| Responsable | Sebastián Barreto |
+| Estimación | 5 puntos de historia |
+| Paso a paso | 1. El administrador abre un evento cerrado. |
+| | 2. Selecciona el resultado oficial. |
+| | 3. Oprime Registrar. |
+| | 4. El sistema valida que el evento ya cerró y guarda el resultado. |
+| Criterios de aceptación | · Solo se puede registrar el resultado cuando el evento ya cerró. |
+| | · Si el evento no ha cerrado, el sistema no permite registrar el resultado y muestra un mensaje. |
+| | · Solo el administrador puede registrar el resultado. |
+| Mockups | ![Mockup HU10](Mockup-HU10.png) |
+
+**Revisión**
+
+| Criterio | Comentario | Realizado por |
+|---|---|---|
+| Completo | El detalle y el mockup son completos. Hace falta especificar qué mensaje recibe el administrador si el evento aún no cerró. | Karla Martín |
+| Consistente | Es consistente: solo se puede registrar cuando el evento ya cerró. No es claro si el resultado se puede registrar más de una vez (se relaciona con HU13). | Karla Martín |
+| Negociable | Es necesaria: sin resultado oficial no hay ganadores ni premios. | Karla Martín |
+| Valiosa | Es valiosa porque define los ganadores. | Karla Martín |
+| Estimable | Se puede estimar con la descripción y los criterios (5 puntos). | Karla Martín |
+| Pequeña | Debe actualizar los pronósticos de los usuarios; puede tomar más de 2 días. | Karla Martín |
+| Comprobable | Es comprobable con un evento cerrado y uno abierto. Solo falta definir cómo se valida el resultado según el tipo de pronóstico. | Karla Martín |
+
+### HU11 — Repartir premios
+
+| Identificador | HU11 |
+|---|---|
+| Nombre | Repartir premios |
+| Descripción | Como administrador, quiero repartir los premios de un evento, para darle sus créditos a los ganadores. La HU es de prioridad alta en el Product Backlog. |
+| Responsable | Sebastián Barreto |
+| Estimación | 8 puntos de historia |
+| Paso a paso | 1. El administrador abre un evento con resultado registrado. |
+| | 2. Revisa la lista de ganadores y sus premios. |
+| | 3. Oprime Repartir premios y confirma. |
+| | 4. El sistema acredita cada premio una sola vez y lo registra en el historial. |
+| Criterios de aceptación | · Cada ganador recibe su premio una sola vez, aunque se repita el proceso. |
+| | · El sistema suma el premio al saldo de cada ganador y lo registra en su historial. |
+| | · Si el proceso se repite o se reintenta, no se vuelve a pagar a quien ya recibió su premio. |
+| Mockups | ![Mockup HU11](Mockup-HU11.png) |
+
+**Revisión**
+
+| Criterio | Comentario | Realizado por |
+|---|---|---|
+| Completo | El detalle y el mockup son completos. Hace falta especificar cómo se calcula el premio de cada ganador. | Daniel Zuluaga |
+| Consistente | Es consistente con la visión del producto: evitar pagos duplicados ante reintentos. No es claro qué pasa si se reparten premios sin resultado registrado. | Daniel Zuluaga |
+| Negociable | Es necesaria: es el cierre del flujo de créditos de un evento. | Daniel Zuluaga |
+| Valiosa | Es valiosa porque entrega los créditos a los ganadores de forma verificable. | Daniel Zuluaga |
+| Estimable | Se puede estimar, aunque tiene riesgo por la regla de no duplicar pagos (8 puntos). | Daniel Zuluaga |
+| Pequeña | Es la HU más grande del sprint; por la idempotencia y el historial conviene dividirla (cálculo y reparto) si no cabe en el sprint. | Daniel Zuluaga |
+| Comprobable | Es comprobable repitiendo el proceso y verificando un solo pago. Falta saber qué mensaje ve el administrador al repetir el proceso. | Daniel Zuluaga |
+
+### HU12 — Cancelar evento
+
+| Identificador | HU12 |
+|---|---|
+| Nombre | Cancelar evento |
+| Descripción | Como administrador, quiero cancelar un evento, para devolver los créditos a quienes participaron. La HU es de prioridad media en el Product Backlog. |
+| Responsable | Dana Quevedo |
+| Estimación | 5 puntos de historia |
+| Paso a paso | 1. El administrador abre la lista de eventos. |
+| | 2. Selecciona el evento y oprime Cancelar. |
+| | 3. Confirma la cancelación en el cuadro de diálogo. |
+| | 4. El sistema devuelve a cada usuario los créditos que usó y registra el movimiento. |
+| Criterios de aceptación | · A cada usuario se le devuelven los créditos que usó. |
+| | · El administrador confirma la cancelación antes de ejecutarla. |
+| | · Las devoluciones quedan registradas en el historial de cada usuario. |
+| Mockups | ![Mockup HU12](Mockup-HU12.png) |
+
+**Revisión**
+
+| Criterio | Comentario | Realizado por |
+|---|---|---|
+| Completo | El detalle y el mockup son completos. Hace falta especificar si se puede cancelar un evento que ya tiene resultado. | Sebastián Barreto |
+| Consistente | Es consistente con el backlog: se devuelven los créditos que cada usuario usó. No es claro qué estado final tienen los pronósticos del evento cancelado. | Sebastián Barreto |
+| Negociable | Es una HU de prioridad media; puede entrar después de las historias esenciales. | Sebastián Barreto |
+| Valiosa | Es valiosa porque protege a los usuarios ante eventos que no se juegan. | Sebastián Barreto |
+| Estimable | Se puede estimar con la descripción y los criterios (5 puntos). | Sebastián Barreto |
+| Pequeña | Debe devolver créditos a varios usuarios y registrar cada movimiento; puede tomar más de 2 días. | Sebastián Barreto |
+| Comprobable | Es comprobable: se cancela con varios participantes y se revisan los saldos. Falta saber qué se espera si el evento ya se canceló. | Sebastián Barreto |
+
+### HU13 — Corregir resultado
+
+| Identificador | HU13 |
+|---|---|
+| Nombre | Corregir resultado |
+| Descripción | Como administrador, quiero corregir un resultado equivocado, para que los premios queden bien. La HU es de prioridad media en el Product Backlog. |
+| Responsable | Dana Quevedo |
+| Estimación | 5 puntos de historia |
+| Paso a paso | 1. El administrador abre el evento con resultado equivocado. |
+| | 2. Selecciona el resultado correcto y oprime Corregir. |
+| | 3. El sistema guarda el resultado anterior. |
+| | 4. El sistema corrige los premios según el nuevo resultado. |
+| Criterios de aceptación | · Se guarda el resultado anterior y se corrigen los premios. |
+| | · El resultado anterior queda guardado como historial. |
+| | · Los premios se recalculan según el resultado corregido. |
+| Mockups | ![Mockup HU13](Mockup-HU13.png) |
+
+**Revisión**
+
+| Criterio | Comentario | Realizado por |
+|---|---|---|
+| Completo | El detalle y el mockup son completos. Hace falta especificar cómo se corrigen los premios ya entregados a usuarios equivocados. | Dana Quevedo |
+| Consistente | Es consistente con el backlog: se guarda el resultado anterior y se corrigen los premios. Depende de HU10 y HU11. | Dana Quevedo |
+| Negociable | Es una HU de prioridad media; puede entrar después de la entrega principal. | Dana Quevedo |
+| Valiosa | Es valiosa porque evita que los errores humanos dejen premios mal entregados. | Dana Quevedo |
+| Estimable | Se puede estimar, con incertidumbre por el recálculo de premios (5 puntos). | Dana Quevedo |
+| Pequeña | Puede tomar más de 2 días por el recálculo de premios. | Dana Quevedo |
+| Comprobable | Es comprobable con un resultado corregido y la revisión de saldos. Falta saber qué pasa si un usuario ya no tiene créditos para devolver. | Dana Quevedo |
+
+### HU14 — Corregir saldo
+
+| Identificador | HU14 |
+|---|---|
+| Nombre | Corregir saldo |
+| Descripción | Como administrador, quiero corregir el saldo de un usuario indicando el motivo, para arreglar errores. La HU es de prioridad media en el Product Backlog. |
+| Responsable | Dana Quevedo |
+| Estimación | 3 puntos de historia |
+| Paso a paso | 1. El administrador busca al usuario y abre Corregir saldo. |
+| | 2. Indica el ajuste y escribe el motivo. |
+| | 3. Oprime Corregir. |
+| | 4. El sistema registra un nuevo movimiento sin borrar el original. |
+| Criterios de aceptación | · El motivo es obligatorio y el movimiento original no se borra. |
+| | · Si no se indica el motivo, el sistema no permite guardar la corrección. |
+| | · La corrección se registra como un nuevo movimiento en el historial. |
+| Mockups | ![Mockup HU14](Mockup-HU14.png) |
+
+**Revisión**
+
+| Criterio | Comentario | Realizado por |
+|---|---|---|
+| Completo | El detalle y el mockup son completos. Hace falta especificar si la corrección puede ser positiva y negativa. | Karla Martín |
+| Consistente | Es consistente: el motivo es obligatorio y el movimiento original no se borra, igual que la visión del producto. No es claro si hay un límite para el ajuste. | Karla Martín |
+| Negociable | Es una HU de prioridad media; sirve de apoyo para errores. | Karla Martín |
+| Valiosa | Es valiosa porque permite arreglar errores sin romper el historial. | Karla Martín |
+| Estimable | Se puede estimar con la descripción y los criterios (3 puntos). | Karla Martín |
+| Pequeña | Es una HU corta y se puede realizar en menos de 2 días. | Karla Martín |
+| Comprobable | Es comprobable con y sin motivo y verificando que el movimiento original se conserva. | Karla Martín |
+
+### HU15 — Revisar reportes
+
+| Identificador | HU15 |
+|---|---|
+| Nombre | Revisar reportes |
+| Descripción | Como administrador, quiero ver reportes de torneos, participación y saldos, para detectar errores y atender reclamos. La HU es de prioridad media en el Product Backlog. |
+| Responsable | Dana Quevedo |
+| Estimación | 5 puntos de historia |
+| Paso a paso | 1. El administrador abre la opción Reportes. |
+| | 2. Elige el reporte de torneos, participación o saldos. |
+| | 3. El sistema muestra la información y destaca los usuarios cuyo saldo no cuadra con su historial. |
+| Criterios de aceptación | · Muestra los usuarios cuyo saldo no cuadra con su historial. |
+| | · Hay reportes de torneos, de participación y de saldos. |
+| | · Se destacan los usuarios con diferencia entre saldo e historial. |
+| Mockups | ![Mockup HU15](Mockup-HU15.png) |
+
+**Revisión**
+
+| Criterio | Comentario | Realizado por |
+|---|---|---|
+| Completo | El detalle y el mockup son completos. Hace falta especificar qué datos incluye cada reporte y si se pueden filtrar. | Daniel Zuluaga |
+| Consistente | Es consistente con el backlog: muestra los usuarios cuyo saldo no cuadra. El enunciado no aclara si los reportes se pueden exportar. | Daniel Zuluaga |
+| Negociable | Es una HU de prioridad media; puede entrar después de la entrega principal. | Daniel Zuluaga |
+| Valiosa | Es valiosa porque permite detectar errores y atender reclamos. | Daniel Zuluaga |
+| Estimable | Se puede estimar, aunque hay incertidumbre por el contenido de los reportes (5 puntos). | Daniel Zuluaga |
+| Pequeña | Tiene tres reportes; puede tomar más de 2 días y podría dividirse por reporte. | Daniel Zuluaga |
+| Comprobable | Es comprobable creando un saldo que no cuadra y verificando que aparece. | Daniel Zuluaga |

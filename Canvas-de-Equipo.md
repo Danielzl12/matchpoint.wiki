@@ -3,7 +3,7 @@
 **Equipo número:** 3
 **Proyecto:** MatchPoint · Nexo Digital Labs
 
-![Canvas de Equipo](https://github.com/Danielzl12/matchpoint/raw/main/Canvas-de-Equipo.png)
+![Canvas de Equipo](Canvas-de-Equipo.png)
 
 El Canvas de Equipo es una herramienta que permite al equipo ponerse de acuerdo, desde el inicio del proyecto, sobre sus objetivos, sus roles, sus valores y su forma de trabajar. A continuación se explica cada sección del canvas.
 
